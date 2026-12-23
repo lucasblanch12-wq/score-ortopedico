@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f5f8b">
+  <meta name="description" content="Carga de scores ortopédicos en una base de datos única">
+  <title>Scores Ortopédicos</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra">
+    <button id="btn-volver" class="icono" aria-label="Volver" hidden>‹</button>
+    <h1 id="titulo">Scores Ortopédicos</h1>
+    <span id="estado-red" class="pill" title="Estado de conexión"></span>
+  </header>
+  <main id="vista" aria-live="polite"></main>
+  <div id="toast" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
