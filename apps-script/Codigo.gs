@@ -467,6 +467,12 @@ function reprocesarTodo() {
       registrarResultado_(def, respuestas, fr.getId(), fr.getTimestamp());
     });
   });
+  // Cargas hechas desde la app: se recalculan desde la pestaña "Respuestas app"
+  const crudas = ss.getSheetByName('Respuestas app');
+  if (crudas) crudas.getDataRange().getValues().slice(1).forEach(f => {
+    const def = SCORES.find(d => d.id === f[2]);
+    if (def) registrarResultado_(def, porTitulo_(def, JSON.parse(f[3])), f[1], f[0]);
+  });
 }
 
 function definicionPorHoja_(hoja) {
